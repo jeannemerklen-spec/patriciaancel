@@ -18,7 +18,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
-/* Plan : identité de la carte de visite. Bleus uniquement, aucun noir, thème clair unique. Geste fort : le portrait entouré de cercles concentriques. */
+/* Plan : identité de la carte de visite. Bleus uniquement, aucun noir, thème clair unique. Geste fort : le portrait rond à l'accueil. */
 /* Les éléments marqués data-draft sont retirés de la version en ligne (build.py) tant que l'info manque. */
 :root{color-scheme:light;--bg:#FAFBFE;--surface:#EEF3FA;--ink:#1E4273;--muted:#4A6A94;--accent:#2563A8;--accent2:#3F78B8;--line:#D5E0EE;--ring1:#CFE0F0;--ring2:#DFE9F5;--ring3:#EDF2FA;--todo-bg:#FFF1CC;--todo-ink:#7A4B00;--display:"DM Serif Display","Iowan Old Style",Georgia,serif;--body:"Poppins","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -62,7 +62,7 @@ h1 em{display:block;font-style:italic;color:var(--accent2)}
 .lead{font-size:1.1875rem;color:var(--muted);margin-top:24px;max-width:46ch}
 .btn{display:inline-block;margin-top:32px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none;padding:14px 26px;border-radius:999px}
 .btn:hover{filter:brightness(1.1)}
-.portrait{margin:54px auto;width:min(290px,58vw);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 16px var(--ring1),0 0 0 34px var(--ring2),0 0 0 54px var(--ring3)}
+.portrait{margin:0 auto;width:min(320px,72vw);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--surface),0 0 0 7px var(--line)}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover}
 @media (max-width:760px){.hero{grid-template-columns:1fr;padding-block:24px 64px}.portrait{order:2}}
 </style>
