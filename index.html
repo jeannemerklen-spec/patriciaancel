@@ -13,11 +13,12 @@
 <meta content="https://patriciaancel.fr/" property="og:url"/>
 <meta content="Sexologue et hypnose arrêt du tabac à Montpellier | Patricia Ancel" property="og:title"/>
 <meta content="Patricia Ancel, sexologue clinicienne et hypnothérapeute à Montpellier, plus de 25 ans d'expérience. Troubles sexuels, couple, arrêt du tabac et de la cigarette électronique par l'hypnose, stress, anxiété. Rendez-vous au 06 10 49 34 48." property="og:description"/>
+<meta content="https://patriciaancel.fr/patricia-ancel.jpg" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet"/>
 <style>
-/* Plan : une colonne de lecture alignée à gauche, bleu brume, un seul geste fort : le cercle qui respire. */
+/* Plan : une colonne de lecture alignée à gauche, bleu brume, un seul geste fort : le portrait rond à l'accueil. */
 /* Les éléments marqués data-draft sont retirés de la version en ligne (build.py) tant que l'info manque. */
 :root{--bg:#E8EEF1;--surface:#F6F9FA;--ink:#12283A;--muted:#4C6272;--accent:#0B6F7A;--line:#C6D4DB;--todo-bg:#FFF1CC;--todo-ink:#7A4B00;--display:"Instrument Serif","Iowan Old Style",Georgia,serif;--body:"Albert Sans","Segoe UI",system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0D1A23;--surface:#142631;--ink:#E6EEF2;--muted:#9FB4C0;--accent:#63C7CF;--line:#27404E;--todo-bg:#3A2C08;--todo-ink:#F2CF7A}}
@@ -63,22 +64,9 @@ h1 em{display:block;font-style:italic;color:var(--accent)}
 .lead{font-size:1.1875rem;color:var(--muted);margin-top:24px;max-width:46ch}
 .btn{display:inline-block;margin-top:32px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none;padding:14px 26px;border-radius:999px}
 .btn:hover{filter:brightness(1.1)}
-.breath{position:relative;width:min(300px,72vw);aspect-ratio:1;margin:0 auto;display:grid;place-items:center}
-.breath .ring{position:absolute;inset:0;border-radius:50%;border:1px solid var(--line)}
-.breath .disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--surface),transparent 70%),var(--accent);opacity:.22;transform:scale(.86)}
-.breath span{position:relative;font-family:var(--display);font-style:italic;font-size:1.75rem;color:var(--ink)}
-.breath .in,.breath .out{display:none;position:absolute}
-@media (prefers-reduced-motion:no-preference){
-  .breath .disc{animation:souffle 10s ease-in-out infinite}
-  .breath .still{display:none}
-  .breath .in,.breath .out{display:block}
-  .breath .in{animation:mot-in 10s linear infinite}
-  .breath .out{animation:mot-out 10s linear infinite}
-}
-@keyframes souffle{0%,100%{transform:scale(.66)}50%{transform:scale(1)}}
-@keyframes mot-in{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
-@keyframes mot-out{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
-@media (max-width:760px){.hero{grid-template-columns:1fr;padding-block:24px 64px}.breath{order:2}}
+.portrait{margin:0 auto;width:min(320px,72vw);aspect-ratio:1;border-radius:50%;overflow:hidden;outline:1px solid var(--line);outline-offset:12px}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-block:24px 64px}.portrait{order:2}}
 </style>
 <main id="accueil">
 <div class="wrap hero">
@@ -88,13 +76,7 @@ h1 em{display:block;font-style:italic;color:var(--accent)}
 <p class="lead">Patricia Ancel exerce depuis plus de 25 ans. Elle vous reçoit à Montpellier, en séances individuelles et en couple.</p>
 <a class="btn" href="#contact">Prendre rendez-vous</a>
 </div>
-<div aria-hidden="true" class="breath">
-<div class="ring"></div>
-<div class="disc"></div>
-<span class="still">Respirez</span>
-<span class="in">Inspirez</span>
-<span class="out">Expirez</span>
-</div>
+<figure class="portrait"><img alt="Patricia Ancel, sexologue clinicienne et hypnothérapeute" height="720" src="patricia-ancel.jpg" width="720"/></figure>
 </div>
 <style>
 .steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
@@ -118,7 +100,6 @@ h1 em{display:block;font-style:italic;color:var(--accent)}
 <li>Hypnothérapeute, diplômée de l'Institut d'Hypnose Clinique, Paris</li>
 </ul>
 <p>Cabinet de psychothérapies, thérapies brèves, séances individuelles et en couple, à Montpellier.</p>
-
 </div>
 </div>
 </section>
@@ -253,7 +234,7 @@ footer p{max-width:80ch}
 </div>
 </footer>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Patricia Ancel, sexologue clinicienne et hypnothérapeute", "telephone": "+33610493448", "address": {"@type": "PostalAddress", "streetAddress": "120 rue Nina Simone, immeuble Fahrenheit, 1er étage", "postalCode": "34000", "addressLocality": "Montpellier", "addressCountry": "FR"}, "url": "https://patriciaancel.fr/"}
+{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Patricia Ancel, sexologue clinicienne et hypnothérapeute", "telephone": "+33610493448", "address": {"@type": "PostalAddress", "streetAddress": "120 rue Nina Simone, immeuble Fahrenheit, 1er étage", "postalCode": "34000", "addressLocality": "Montpellier", "addressCountry": "FR"}, "url": "https://patriciaancel.fr/", "image": "https://patriciaancel.fr/patricia-ancel.jpg"}
 </script>
 </body>
 </html>
