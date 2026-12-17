@@ -18,7 +18,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
-/* Plan : identité de la carte de visite. Bleus uniquement, aucun noir, thème clair unique. Geste fort : le portrait rond à l'accueil. */
+/* Plan : identité de la carte de visite. Bleus uniquement, aucun noir, thème clair unique. Gestes forts : le portrait rond à l'accueil, les cercles concentriques de la carte dans le coin en haut à gauche. */
 /* Les éléments marqués data-draft sont retirés de la version en ligne (build.py) tant que l'info manque. */
 :root{color-scheme:light;--bg:#FAFBFE;--surface:#EEF3FA;--ink:#1E4273;--muted:#4A6A94;--accent:#2563A8;--accent2:#3F78B8;--line:#D5E0EE;--ring1:#CFE0F0;--ring2:#DFE9F5;--ring3:#EDF2FA;--todo-bg:#FFF1CC;--todo-ink:#7A4B00;--display:"DM Serif Display","Iowan Old Style",Georgia,serif;--body:"Poppins","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -36,6 +36,10 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
+<style>
+.deco{position:absolute;top:0;left:0;z-index:-1;width:clamp(240px,34vw,430px);aspect-ratio:1;pointer-events:none;background:radial-gradient(circle farthest-side at 0 0,#C6DAED 0 24%,#D8E5F2 24% 49%,#E6EEF8 49% 74%,#F1F5FB 74% 100%,transparent 100%)}
+</style>
+<div aria-hidden="true" class="deco"></div>
 <style>
 .top{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;justify-content:space-between;padding-block:24px}
 .brand{font-family:var(--display);font-size:1.5rem;color:var(--accent);text-decoration:none}
